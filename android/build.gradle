@@ -48,6 +48,8 @@ dependencies {
 //    implementation(name: 'qcloud-foundation-1.5.55', ext: 'aar')
 //    implementation(name: 'cos-android-nobeacon-5.9.13', ext: 'aar')
 
-    implementation 'com.qcloud.cos:cos-android:5.9.46'
+//    implementation 'com.qcloud.cos:cos-android:5.9.46'
+    //https://cloud.tencent.com/document/product/436/12159 关闭腾讯灯塔上报功能
+    implementation 'com.qcloud.cos:cos-android-nobeacon:5.9.46'
     implementation 'net.sourceforge.streamsupport:streamsupport-minifuture:1.7.4'
 }

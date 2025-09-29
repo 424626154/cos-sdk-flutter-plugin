@@ -60,6 +60,7 @@ import com.tencent.qcloud.core.logger.LogCategory;
 import com.tencent.qcloud.core.logger.LogLevel;
 import com.tencent.qcloud.core.logger.channel.CosLogListener;
 import com.tencent.qcloud.core.task.TaskExecutors;
+import com.tencent.qcloud.track.PrivacyService;
 
 import java.net.InetAddress;
 import java.util.ArrayList;
@@ -98,6 +99,7 @@ public class CosPlugin implements FlutterPlugin, Pigeon.CosApi, Pigeon.CosServic
     @Override
     public void onAttachedToEngine(@NonNull FlutterPluginBinding flutterPluginBinding) {
         context = flutterPluginBinding.getApplicationContext();
+        PrivacyService.closeReport();
         Pigeon.CosApi.setup(flutterPluginBinding.getBinaryMessenger(), this);
         Pigeon.CosServiceApi.setup(flutterPluginBinding.getBinaryMessenger(), this);
         Pigeon.CosTransferApi.setup(flutterPluginBinding.getBinaryMessenger(), this);
